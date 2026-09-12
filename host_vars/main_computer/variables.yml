@@ -40,6 +40,9 @@ neovim_plugins:
   - name: yaegassy/coc-astro
     options:
       do: yarn install --frozen-lockfile
+  - name: oxc-project/coc-oxc
+    options:
+      do: yarn install --frozen-lockfile
   - name: nvim-treesitter/nvim-treesitter
     options:
       do: :TSUpdate
