@@ -32,6 +32,7 @@
               - ecryptfs-utils
               - gnome-keyring
               - whois
+              - python-is-python3
             state: present
 
         - name: Get language packages
@@ -175,7 +176,7 @@
           ansible.builtin.get_url:
             url: "{{ nono.deb_url }}"
             dest: "{{ nono.deb_file }}"
-            mode: '0644'
+            mode: "0644"
 
         - name: Install nono CLI package
           ansible.builtin.apt:
